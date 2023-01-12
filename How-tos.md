@@ -11,8 +11,6 @@ For general and latest information on Cloudflared, please revise the [official C
 
 ![Cloudflare Docs Picture](https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png)
 
-[cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
-
 ## Creation of Account
 
 Create a free Cloudflare account at [cloudflare.com][cloudflare] and follow
@@ -100,3 +98,9 @@ to use this tunnel.
 1. Make sure to adapt your Home Assistant
    [configuration.yaml](https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml)
    to allow proxying traffic from this add-on.
+
+[cloudflare]: https://www.cloudflare.com/
+[cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
+[cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
+[domainarticle]: https://www.linkedin.com/pulse/what-do-domain-name-how-get-one-free-tobias-brenner?trk=public_post-content_share-article
+[freenom]: https://freenom.com
