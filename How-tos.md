@@ -1,5 +1,4 @@
-Welcome to the addon-cloudflared wiki!
-
+Please find below the most important How-Tos regarding accessing HomeAssistant via your Cloudflare tunnel.
 
 # Get a Domain name
 
@@ -7,6 +6,12 @@ If you do not already have a domain name, get one. You can get one at
 [Freenom][freenom] following [this article][domainarticle].
 
 # Cloudflare
+
+For general and latest information on Cloudflared, please revise the [official Cloudflare documentation][cloudflare-docs].
+
+![Cloudflare Docs Picture](https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png)
+
+[cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
 
 ## Creation of Account
 
@@ -50,15 +55,6 @@ remote managed tunnel. Have a look at this [how-to](remote-tunnel.md).
 
 Keep in mind, when using remote tunnels, you will need to configure all hosts
 (including Home Assistant) by yourself.
-
-## Cloudflare Documentation
-
-Revise the [official Cloudflare documentation][cloudflare-docs]
-to see latest information.
-
-![Cloudflare Docs Picture](https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png)
-
-[cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
 
 ## How to configure remote tunnels
 
