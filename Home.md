@@ -7,5 +7,5 @@ Please have a look at the following sections and topics:
     * [Cloudflare](https://github.com/brenner-tobias/addon-cloudflared/wiki/How-tos#cloudflare)
 
 * [[Troubleshooting]]
-    *[400: Bad Request error](https://github.com/brenner-tobias/addon-cloudflared/wiki/Troubleshooting#400-bad-request-error)
-    *[Webhook failed with the status code 503 while updating location](https://github.com/brenner-tobias/addon-cloudflared/wiki/Troubleshooting#webhook-failed-with-the-status-code-503-while-updating-location)
+    * [400: Bad Request error](https://github.com/brenner-tobias/addon-cloudflared/wiki/Troubleshooting#400-bad-request-error)
+    * [Webhook failed with the status code 503 while updating location](https://github.com/brenner-tobias/addon-cloudflared/wiki/Troubleshooting#webhook-failed-with-the-status-code-503-while-updating-location)
