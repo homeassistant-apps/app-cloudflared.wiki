@@ -4,7 +4,7 @@ to use this tunnel.
 
 ## Step by step
 
-1. Open [https://dash.teams.cloudflare.com](https://dash.teams.cloudflare.com)
+1. Open [https://one.dash.cloudflare.com/](https://one.dash.cloudflare.com/)
    and login.
 1. Search for the `Tunnels` section in the `Access` menu and create a new tunnel.
    ![Step 1](https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/1.png)
