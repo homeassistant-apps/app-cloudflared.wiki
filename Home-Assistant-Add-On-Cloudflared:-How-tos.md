@@ -2,7 +2,7 @@ Welcome to the addon-cloudflared wiki!
 
 
 
-#How to configure remote tunnels
+# How to configure remote tunnels
 
 Follow the next steps to create a Cloudflare Tunnel with the
 Cloudflare Zero Trust Dashboard and connect the Cloudflared Home Assistant add-on
