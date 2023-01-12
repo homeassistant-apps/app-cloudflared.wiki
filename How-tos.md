@@ -49,7 +49,7 @@ options can be used.
 
 If you want to set up a more sophisticated tunnel with full flexibility and
 maintain it from the Cloudflare Zero Trust Dashboard, you should go for the
-remote managed tunnel. Have a look at this [how-to](remote-tunnel.md).
+remote managed tunnel. Have a look at this [how-to](#Howtoconfigureremotetunnels).
 
 Keep in mind, when using remote tunnels, you will need to configure all hosts
 (including Home Assistant) by yourself.
