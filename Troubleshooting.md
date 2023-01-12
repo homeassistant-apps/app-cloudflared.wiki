@@ -1,10 +1,12 @@
-## 400: Bad Request error
+In this page you can find the most common problems users reported and respecting solutions for them.
+
+# 400: Bad Request error
 
 Make sure to add the [trusted proxy setting](https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml) correctly.
 Make sure to copy and paste the code snippet without adapting anything.
 There is no need to adapt IP ranges as the add-on is working as proxy.
 
-## Webhook failed with the status code 503 while updating location
+# Webhook failed with the status code 503 while updating location
 
 Cloudflare use heuritstic-based rules to reject bots and web-site attacts.
 Sometimes this results in false positives, rejects legitimate Companion App traffic breaking some app features.
