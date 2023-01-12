@@ -44,7 +44,7 @@ In general you can use both tunnel types (remote or local) with this add-on.
 
 If you like to configure your tunnel from within the add-on configuration page
 and are happy with the given options, the local tunnel is what you are looking
-for. Take a look at the [add-on docs](../cloudflared/DOCS.md), to see what
+for. Take a look at the [add-on docs][add-on-docs], to see what
 options can be used.
 
 If you want to set up a more sophisticated tunnel with full flexibility and
@@ -99,6 +99,7 @@ to use this tunnel.
    [configuration.yaml](https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml)
    to allow proxying traffic from this add-on.
 
+[add-on-docs]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md
 [cloudflare]: https://www.cloudflare.com/
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
