@@ -1,5 +1,3 @@
-# Cloudflare local vs. remote managed tunnels
-
 ## About
 
 Check the following information if you are unsure which tunnel type to use
@@ -24,6 +22,6 @@ Keep in mind, when using remote tunnels, you will need to configure all hosts
 Revise the [official Cloudflare documentation][cloudflare-docs]
 to see latest information.
 
-![Cloudflare Docs Picture](images/10.png)
+![Cloudflare Docs Picture](https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png)
 
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
