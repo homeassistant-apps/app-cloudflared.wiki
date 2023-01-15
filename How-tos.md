@@ -71,7 +71,7 @@ Follow the next steps to create a Cloudflare Tunnel with the
 Cloudflare Zero Trust Dashboard and connect the Cloudflared Home Assistant add-on
 to use this tunnel.
 
-1. Open [https://one.dash.cloudflare.com/](https://one.dash.cloudflare.com/)
+1. Open the [Cloudflare Zero Trust Dashboard][cloudflare-zero-trust-dashboard]
    and login.
 1. Search for the `Tunnels` section in the `Access` menu and create a new tunnel.
    ![Step 1](https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/1.png)
@@ -115,6 +115,7 @@ to use this tunnel.
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
 [cloudflare-docs-picture]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png
 [cloudflare-issue]: https://github.com/cloudflare/cloudflared/issues/93
+[cloudflare-zero-trust-dashboard]: https://one.dash.cloudflare.com/
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
 [domainarticle]: https://www.linkedin.com/pulse/what-do-domain-name-how-get-one-free-tobias-brenner?trk=public_post-content_share-article
 [freenom]: https://freenom.com
