@@ -21,8 +21,7 @@ the tutorial [Getting started with Cloudflare][cloudflaretutorial].
 The add-on downloads after authentication a `cert.pem` file to authenticate
 your instance of cloudflared against your Cloudflare account.
 You can not revoke access to this file from your Cloudflare account!
-The [issue](https://github.com/cloudflare/cloudflared/issues/93)
-still persists.
+The [issue][cloudflare-issue] still persists.
 
 Workaround:
 
@@ -40,8 +39,8 @@ secondary account from your primary account.
 After your tunnel is setup and working, you may wish to add additional security
 measures.
 
-For example you could add a [WAF rule](https://developers.cloudflare.com/waf/) in
-Cloudflare which blocks requests outside your country.
+For example you could add a [WAF rule][waf-rule] in Cloudflare which blocks requests
+outside your country.
 
 You can also use Cloudflare Access to present an authentication page before users
 are able to access Home Assistant, see the
@@ -115,7 +114,9 @@ to use this tunnel.
 [cloudflare]: https://www.cloudflare.com/
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
 [cloudflare-docs-picture]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png
+[cloudflare-issue]: https://github.com/cloudflare/cloudflared/issues/93
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
 [domainarticle]: https://www.linkedin.com/pulse/what-do-domain-name-how-get-one-free-tobias-brenner?trk=public_post-content_share-article
 [freenom]: https://freenom.com
 [self-hosted-applications]: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/self-hosted-apps/
+[waf-rule]: https://developers.cloudflare.com/waf/
