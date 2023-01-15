@@ -2,7 +2,7 @@ In this page you can find the most common problems users reported and respecting
 
 # 400: Bad Request error
 
-Make sure to add the [trusted proxy setting](https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml) correctly.
+Make sure to add the [trusted proxy setting][trusted-proxy-setting] correctly.
 Make sure to copy and paste the code snippet without adapting anything.
 There is no need to adapt IP ranges as the add-on is working as proxy.
 
@@ -69,3 +69,5 @@ If you still see that some sporadic 503 errors here and there, when working over
 1. Disabling _Bot Fight Mode_ in Security / Bot.
 2. Disabling _Browser Integrity Check_ in _Security Setting_.
 3. Set _Security Level_ to _Low_ to reduce risk of showing Challenge page to the _Companion App_.
+
+[trusted-proxy-setting]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
