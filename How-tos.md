@@ -35,6 +35,18 @@ Workaround:
 If your `cert.pem` file is compromised, you can revoke your
 secondary account from your primary account.
 
+## Securing access to Home Assistant
+
+After your tunnel is setup and working, you may wish to add additional security
+measures.
+
+For example you could add a [WAF rule](https://developers.cloudflare.com/waf/) in
+Cloudflare which blocks requests outside your country.
+
+You can also use Cloudflare Access to present an authentication page before users
+are able to access Home Assistant, see the
+[self-hosted applications][self-hosted-applications] docs.
+
 ## Local vs. remote managed tunnels
 
 Check the following information if you are unsure which tunnel type to use
@@ -105,3 +117,4 @@ to use this tunnel.
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
 [domainarticle]: https://www.linkedin.com/pulse/what-do-domain-name-how-get-one-free-tobias-brenner?trk=public_post-content_share-article
 [freenom]: https://freenom.com
+[self-hosted-applications]: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/self-hosted-apps/
