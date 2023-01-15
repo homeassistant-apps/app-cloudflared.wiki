@@ -9,7 +9,7 @@ If you do not already have a domain name, get one. You can get one at
 
 For general and latest information on Cloudflared, please revise the [official Cloudflare documentation][cloudflare-docs].
 
-![Cloudflare Docs Picture](https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png)
+![Cloudflare Docs Picture][cloudflare-docs-picture]
 
 ## Creation of Account
 
@@ -114,6 +114,7 @@ to use this tunnel.
 [add-on-docs]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md
 [cloudflare]: https://www.cloudflare.com/
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
+[cloudflare-docs-picture]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
 [domainarticle]: https://www.linkedin.com/pulse/what-do-domain-name-how-get-one-free-tobias-brenner?trk=public_post-content_share-article
 [freenom]: https://freenom.com
