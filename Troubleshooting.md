@@ -70,4 +70,10 @@ If you still see that some sporadic 503 errors here and there, when working over
 2. Disabling _Browser Integrity Check_ in _Security Setting_.
 3. Set _Security Level_ to _Low_ to reduce risk of showing Challenge page to the _Companion App_.
 
+# Remove `additional_hosts` option
+
+If you want to remove the option `additional_hosts` from your add-on configuration, you have to add an empty array, not simply remove it. So looking in YAML this would look like this:
+
+`additional_hosts: []`
+
 [trusted-proxy-setting]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
