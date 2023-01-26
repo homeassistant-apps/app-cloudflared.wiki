@@ -2,8 +2,8 @@ Please find below the most important How-Tos regarding accessing HomeAssistant v
 
 # Get a Domain name
 
-If you do not already have a domain name, get one. You can get one at
-[Freenom][freenom] following [this article][domainarticle].
+If you do not already have a domain name, you get one from [Cloudflare Registrar][cloudflare-registrar],
+[Namecheap][namecheap], [GoDaddy][godaddy] or any other registrar.
 
 # Cloudflare
 
@@ -114,11 +114,13 @@ to use this tunnel.
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
 [cloudflare-docs-picture]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png
 [cloudflare-issue]: https://github.com/cloudflare/cloudflared/issues/93
+[cloudflare-registrar]: https://www.cloudflare.com/products/registrar/
 [cloudflare-zero-trust-dashboard]: https://one.dash.cloudflare.com/
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
 [configuration.yaml]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
 [domainarticle]: https://www.linkedin.com/pulse/what-do-domain-name-how-get-one-free-tobias-brenner?trk=public_post-content_share-article
-[freenom]: https://freenom.com
+[godaddy]: https://www.godaddy.com/
+[namecheap]: https://www.namecheap.com/
 [self-hosted-applications]: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/self-hosted-apps/
 [step-1]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/1.png
 [step-2]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/2.png
