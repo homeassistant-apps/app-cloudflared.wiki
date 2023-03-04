@@ -6,6 +6,10 @@ Make sure to add the [trusted proxy setting][trusted-proxy-setting] correctly.
 Make sure to copy and paste the code snippet without adapting anything.
 There is no need to adapt IP ranges as the add-on is working as proxy.
 
+# 404: Not found
+
+Check that the value of the addon's configuration property _External Home Assistant Hostname_ matches the fully qualified domain name (FQDN) registered in Cloudflare DNS for Home Assistant. For example, if the addon has registered the DNS CNAME record `homeassistant` in the zone `mydomain.tld`, than _External Home Assistant Hostname_ must be set to `homeassistant.mydomain.tld`. Otherwise the addon won't be able to correctly forward requests to a Home Assistant and you'll get _HTTP 404: Not found_ when accessing `homeassistant.mydomain.tld`.
+
 # Webhook failed with the status code 503 while updating location
 
 Cloudflare use heuritstic-based rules to reject bots and web-site attacts.
