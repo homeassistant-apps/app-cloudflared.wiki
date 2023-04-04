@@ -66,7 +66,7 @@ _Root cause_
 
 The problem is apparently caused by Cloudflare falsely detect app location update traffic as a malicious bot attacking the web-site. The app may use unusual header, which are not typical for human browser-based behaviour.
 
-You may noticed that after a while you can remove the rule and the traffic is still accepted. This is probably because Cloudflare algorithms learned that the traffic it legitimate.
+You may noticed that after a while you can remove the rule and the traffic is still accepted. This is probably because Cloudflare algorithms learned that the traffic is legitimate.
 
 _Other methods to try_
 
@@ -83,3 +83,9 @@ If you want to remove the option `additional_hosts` from your add-on configurati
 `additional_hosts: []`
 
 [trusted-proxy-setting]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
+
+# Remove old refresh tokens
+
+After activating _Cloudflare addon_, the authentication can fail, if the _Companion App_ sends old refresh tokens to new URL.
+You can try removing old _Refresh Tokens_ by navigating to user _Profile_ page on `https://<homeassistant>/profile`.
+Click on the trash bin icon to remove the old refresh token and try to re-login to HA.
