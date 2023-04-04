@@ -88,4 +88,4 @@ If you want to remove the option `additional_hosts` from your add-on configurati
 
 After activating _Cloudflare addon_, the authentication can fail, if the _Companion App_ sends old refresh tokens to the new HomeAssistant URL.
 To mitigate the issue you can remove old _Refresh Tokens_ by navigating to user _Profile_ page on `https://<homeassistant>/profile`.
-Click on the trash bin icon to remove the old refresh token and try to re-login to HA.
+Click on the trash bin icon to remove the old refresh token and re-login to HA.
