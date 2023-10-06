@@ -114,7 +114,7 @@ to use this tunnel.
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
 [cloudflare-docs-picture]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png
 [cloudflare-issue]: https://github.com/cloudflare/cloudflared/issues/93
-[cloudflare-registrar]: https://www.cloudflare.com/products/registrar/
+[cloudflare-registrar]: https://www.cloudflare.com/en-gb/products/registrar/
 [cloudflare-zero-trust-dashboard]: https://one.dash.cloudflare.com/
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
 [configuration.yaml]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
