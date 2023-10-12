@@ -42,7 +42,7 @@ For that, navigate to _Cloudflare / Security / WAF / Create firewall rule_ and c
 (http.host eq "ha.example.com")
 ```
 There _ha.example.com_ is your domain where you expose your HA installation.
-Set _action_ to this rule to _allow_.
+Set _action_ to this rule to _skip_ and check _All remaining custom rules_ under _WAF components to skip_.
 
 Once you saved, the rule will be applied immediately. You can now force app updating location by clicking the link _Settings / Location / Update location_.
 
