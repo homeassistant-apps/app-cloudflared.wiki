@@ -5,6 +5,8 @@ Please find below the most important How-Tos regarding accessing HomeAssistant v
 If you do not already have a domain name, you get one from [Cloudflare Registrar][cloudflare-registrar],
 [Namecheap][namecheap], [GoDaddy][godaddy] or any other registrar.
 
+**Note**: _Please be aware that domains from **Freenom** do not work anymore, so you have to chose / migrate to another registrar._
+
 # Cloudflare
 
 For general and latest information on Cloudflared, please revise the [official Cloudflare documentation][cloudflare-docs].
