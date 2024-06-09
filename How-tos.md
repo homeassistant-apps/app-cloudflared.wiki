@@ -18,24 +18,6 @@ For general and latest information on Cloudflared, please revise the [official C
 Create a free Cloudflare account at [cloudflare.com][cloudflare] and follow
 the tutorial [Getting started with Cloudflare][cloudflaretutorial].
 
-## Securing access to your Cloudflare account
-
-The add-on downloads after authentication a `cert.pem` file to authenticate
-your instance of cloudflared against your Cloudflare account.
-You can not revoke access to this file from your Cloudflare account!
-The [issue][cloudflare-issue] still persists.
-
-Workaround:
-
-1. Create a new Cloudflare account and invite it to your Cloudflare account
-   that manages your domain:\
-   `Cloudflare Dashboard -> Manage Account -> Members -> Invite Member`
-1. Instead of using your primary account to authenticate the tunnel,
-   use your secondary account.
-
-If your `cert.pem` file is compromised, you can revoke your
-secondary account from your primary account.
-
 ## Securing access to Home Assistant
 
 After your tunnel is setup and working, you may wish to add additional security
@@ -115,7 +97,6 @@ to use this tunnel.
 [cloudflare]: https://www.cloudflare.com/
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
 [cloudflare-docs-picture]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png
-[cloudflare-issue]: https://github.com/cloudflare/cloudflared/issues/93
 [cloudflare-registrar]: https://www.cloudflare.com/en-gb/products/registrar/
 [cloudflare-zero-trust-dashboard]: https://one.dash.cloudflare.com/
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
