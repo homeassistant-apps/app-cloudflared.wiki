@@ -89,3 +89,7 @@ If you want to remove the option `additional_hosts` from your add-on configurati
 After activating _Cloudflare addon_, the authentication can fail, if the _Companion App_ sends old refresh tokens to the new HomeAssistant URL.
 To mitigate the issue you can remove old _Refresh Tokens_ by navigating to user _Profile_ page on `https://<homeassistant>/profile`.
 Click on the trash bin icon to remove the old refresh token and re-login to HomeAssistant.
+
+# Error 1004 NSURLErrorDomain
+
+If you are having problems connecting to HA from different devices / browsers / the companion App and receive error 1004 "NSURLErrorDomain", it might be due to Cloudflare not detecting your encryption mode properly. To solve this, manually select the encryption mode "Full (Strict)" following [this documentation](https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/#update-your-encryption-mode).
