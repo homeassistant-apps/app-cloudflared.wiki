@@ -57,7 +57,7 @@ to use this tunnel.
 
 1. Open the [Cloudflare Zero Trust Dashboard][cloudflare-zero-trust-dashboard]
    and login.
-1. Search for the `Tunnels` section in the `Access` menu and create a new tunnel.
+1. Search for the `Tunnels` section in the `Networks` menu and create a new tunnel.
    ![Step 1][step-1]
 1. Name the tunnel (choose whatever you like) and hit save.
    ![Step 2][step-2]
