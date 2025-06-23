@@ -32,6 +32,9 @@ You can also use Cloudflare Access to present an authentication page before user
 are able to access Home Assistant, see the
 [self-hosted applications][self-hosted-applications] docs.
 
+**Note**: _Please be aware that mobile Home Assistant (companion) apps are not able to work with this setup._
+
+
 ## Local vs. remote managed tunnels
 
 Check the following information if you are unsure which tunnel type to use
