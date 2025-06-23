@@ -97,10 +97,10 @@ to use this tunnel.
 
 [add-on-docs]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md
 [cloudflare]: https://www.cloudflare.com/
-[cloudflare-connect]: https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/
+[cloudflare-connect]: https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/#update-your-nameservers
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
 [cloudflare-docs-picture]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png
-[cloudflare-registrar]: https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/#update-your-nameservers
+[cloudflare-registrar]: https://www.cloudflare.com/de-de/products/registrar/
 [cloudflare-zero-trust-dashboard]: https://one.dash.cloudflare.com/
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
 [configuration.yaml]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
