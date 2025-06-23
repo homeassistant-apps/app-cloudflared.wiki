@@ -95,7 +95,7 @@ to use this tunnel.
 
 [add-on-docs]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md
 [cloudflare]: https://www.cloudflare.com/
-[cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configuration/
+[cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
 [cloudflare-docs-picture]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png
 [cloudflare-registrar]: https://www.cloudflare.com/en-gb/products/registrar/
 [cloudflare-zero-trust-dashboard]: https://one.dash.cloudflare.com/
