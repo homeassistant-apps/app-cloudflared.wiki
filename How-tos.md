@@ -5,6 +5,8 @@ Please find below the most important How-Tos regarding accessing HomeAssistant v
 If you do not already have a domain name, you get one from [Cloudflare Registrar][cloudflare-registrar],
 [Namecheap][namecheap], [GoDaddy][godaddy] or any other registrar.
 
+Add your domain to Cloudflare and configure your registrar to use Cloudflare DNS Nameservers [(documentation)][cloudflare-connect].
+
 **Note**: _Please be aware that domains from **Freenom** do not work anymore, so you have to chose / migrate to another registrar._
 
 # Cloudflare
@@ -95,6 +97,7 @@ to use this tunnel.
 
 [add-on-docs]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md
 [cloudflare]: https://www.cloudflare.com/
+[cloudflare-connect]: https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
 [cloudflare-docs-picture]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png
 [cloudflare-registrar]: https://www.cloudflare.com/en-gb/products/registrar/
