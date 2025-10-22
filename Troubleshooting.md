@@ -93,3 +93,9 @@ Click on the trash bin icon to remove the old refresh token and re-login to Home
 # Error 1004 NSURLErrorDomain
 
 If you are having problems connecting to HA from different devices / browsers / the companion App and receive error 1004 "NSURLErrorDomain", it might be due to Cloudflare not detecting your encryption mode properly. To solve this, manually select the encryption mode "Full (Strict)" following [this documentation](https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/#update-your-encryption-mode).
+
+# Error SSL_ERROR_NO_CYPHER_OVERLAP
+
+If you get this issue when connecting via https via Cloudflare, a potential solution is to force a redirect from HTTP to HTTPS. Go to your Cloudfare dashboard, then click on your domain, SSL/TLS -> Edge Certificates. In the new window, scroll down and check "always use HTTPS".
+
+Another issue leading to this error might be that your SSL certificate is not issued yet. On that same screen (Edge Certificates) at the top you can see the Status of the certificate. If the status is `Pending` and not `Active`, you have to wait for up to 24h for it to be activated.
