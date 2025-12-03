@@ -38,13 +38,13 @@ are able to access Home Assistant, see the
 ## Local vs. remote managed tunnels
 
 Check the following information if you are unsure which tunnel type to use
-with this add-on.
+with this app (add-on).
 
-In general you can use both tunnel types (remote or local) with this add-on.
+In general you can use both tunnel types (remote or local) with this app (add-on).
 
-If you like to configure your tunnel from within the add-on configuration page
+If you like to configure your tunnel from within the app (add-on configuration page
 and are happy with the given options, the local tunnel is what you are looking
-for. Take a look at the [add-on docs][add-on-docs], to see what
+for. Take a look at the [app (add-on) docs][add-on-docs], to see what
 options can be used.
 
 If you want to set up a more sophisticated tunnel with full flexibility and
@@ -57,7 +57,7 @@ Keep in mind, when using remote tunnels, you will need to configure all hosts
 ## How to configure remote tunnels
 
 Follow the next steps to create a Cloudflare Tunnel with the
-Cloudflare Zero Trust Dashboard and connect the Cloudflared Home Assistant add-on
+Cloudflare Zero Trust Dashboard and connect the Cloudflared Home Assistant app (add-on)
 to use this tunnel.
 
 1. Open the [Cloudflare Zero Trust Dashboard][cloudflare-zero-trust-dashboard]
@@ -78,46 +78,46 @@ to use this tunnel.
    see a corresponding error message.
    ![Step 4][step-4]
 1. The dashboard will show your newly created tunnel.
-1. You can `Configure` more hosts (e.g. your NAS, Code Studio add-on, ...)
+1. You can `Configure` more hosts (e.g. your NAS, Code Studio app (add-on), ...)
    or continue with the next step.
    ![Step 5][step-5]
-1. Open your Home Assistant instance and open the Cloudflared add-on configuration
+1. Open your Home Assistant instance and open the Cloudflared app (add-on) configuration
    page. Search for the `tunnel_token` field, named Cloudflare Tunnel Token.
    ![Step 6][step-6]
 1. Copy in your token from step 4 of this guide.
 1. **All other configuration options will be ignored.**
    ![Step 7][step-7]
-1. Start the add-on and check the logs.
+1. Start the app (add-on) and check the logs.
 1. If everything went well, you should be connected to your tunnel.
    ![Step 8][step-8]
 1. Check the Cloudflare Zero Trust Dashboard again to see that your tunnel is
    connected.
 1. You may add additional hosts from there. (Changes will be replicated to your
-   tunnel without the need to restart the tunnel/add-on)
+   tunnel without the need to restart the tunnel/app (add-on))
    ![Step 9][step-9]
 1. Make sure to adapt your Home Assistant [configuration.yaml][configuration.yaml]
-   to allow proxying traffic from this add-on.
+   to allow proxying traffic from this app (add-on).
 
-[add-on-docs]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md
+[add-on-docs]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/cloudflared/DOCS.md
 [cloudflare]: https://www.cloudflare.com/
 [cloudflare-connect]: https://developers.cloudflare.com/dns/zone-setups/full-setup/setup/#update-your-nameservers
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
-[cloudflare-docs-picture]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/10.png
+[cloudflare-docs-picture]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/10.png
 [cloudflare-registrar]: https://www.cloudflare.com/en-us/products/registrar/
 [cloudflare-zero-trust-dashboard]: https://one.dash.cloudflare.com/
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
-[configuration.yaml]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
+[configuration.yaml]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
 [domainarticle]: https://www.linkedin.com/pulse/what-do-domain-name-how-get-one-free-tobias-brenner?trk=public_post-content_share-article
 [godaddy]: https://www.godaddy.com/
 [namecheap]: https://www.namecheap.com/
 [self-hosted-applications]: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/self-hosted-apps/
-[step-1]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/1.png
-[step-2]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/2.png
-[step-3]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/3.png
-[step-4]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/4.png
-[step-5]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/5.png
-[step-6]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/6.png
-[step-7]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/7.png
-[step-8]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/8.png
-[step-9]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/docs/images/9.png
+[step-1]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/1.png
+[step-2]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/2.png
+[step-3]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/3.png
+[step-4]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/4.png
+[step-5]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/5.png
+[step-6]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/6.png
+[step-7]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/7.png
+[step-8]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/8.png
+[step-9]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/9.png
 [waf-rule]: https://developers.cloudflare.com/waf/
