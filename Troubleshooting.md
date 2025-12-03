@@ -4,7 +4,7 @@ In this page you can find the most common problems users reported and respecting
 
 Make sure to add the [trusted proxy setting][trusted-proxy-setting] correctly.
 Make sure to copy and paste the code snippet without adapting anything.
-There is no need to adapt IP ranges as the add-on is working as proxy.
+There is no need to adapt IP ranges as the app (add-on) is working as proxy.
 
 # 404: Not found
 
@@ -78,11 +78,11 @@ If you still see that some sporadic 503 errors here and there, when working over
 
 # Remove `additional_hosts` option
 
-If you want to remove the option `additional_hosts` from your add-on configuration, you have to add an empty array, not simply remove it. So looking in YAML this would look like this:
+If you want to remove the option `additional_hosts` from your app (add-on) configuration, you have to add an empty array, not simply remove it. So looking in YAML this would look like this:
 
 `additional_hosts: []`
 
-[trusted-proxy-setting]: https://github.com/brenner-tobias/addon-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
+[trusted-proxy-setting]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
 
 # Login from Companion App fails due to old refresh tokens
 
