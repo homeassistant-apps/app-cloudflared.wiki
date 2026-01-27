@@ -10,6 +10,7 @@ Please have a look at the following sections and topics:
 
 * [[Troubleshooting]]
     * [400: Bad Request error](https://github.com/brenner-tobias/addon-cloudflared/wiki/Troubleshooting#400-bad-request-error)
+    * [404: Not Found](https://github.com/homeassistant-apps/app-cloudflared/wiki/Troubleshooting#404-not-found)
     * [Webhook failed with the status code 503 while updating location](https://github.com/brenner-tobias/addon-cloudflared/wiki/Troubleshooting#webhook-failed-with-the-status-code-503-while-updating-location)
     * [Remove additional_hosts option](https://github.com/brenner-tobias/addon-cloudflared/wiki/Troubleshooting#remove-additional_hosts-option)
     * [Login from Companion App fails due to old refresh tokens](https://github.com/homeassistant-apps/app-cloudflared/wiki/Troubleshooting#login-from-companion-app-fails-due-to-old-refresh-tokens)
