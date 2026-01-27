@@ -4,13 +4,13 @@ In this page you can find the most common problems users reported and respecting
 
 Make sure to add the [trusted proxy setting][trusted-proxy-setting] correctly.
 Make sure to copy and paste the code snippet without adapting anything.
-There is no need to adapt IP ranges as the app (add-on) is working as proxy.
+There is no need to adapt IP ranges as the app is working as proxy.
 
 # 404: Not found
 
-Check that the value of the addon's configuration property _External Home Assistant Hostname_ matches the fully qualified domain name (FQDN) registered in Cloudflare DNS for Home Assistant.
+Check that the value of the apps's configuration property _External Home Assistant Hostname_ matches the fully qualified domain name (FQDN) registered in Cloudflare DNS for Home Assistant.
 
-For example, if the addon has registered the DNS CNAME record `homeassistant` in the zone `mydomain.tld`, than _External Home Assistant Hostname_ must be set to `homeassistant.mydomain.tld`. Otherwise the addon won't be able to correctly forward requests to a Home Assistant and you'll get _HTTP 404: Not found_ when accessing `homeassistant.mydomain.tld`.
+For example, if the app has registered the DNS CNAME record `homeassistant` in the zone `mydomain.tld`, than _External Home Assistant Hostname_ must be set to `homeassistant.mydomain.tld`. Otherwise the app won't be able to correctly forward requests to a Home Assistant and you'll get _HTTP 404: Not found_ when accessing `homeassistant.mydomain.tld`.
 
 # Webhook failed with the status code 503 while updating location
 
@@ -78,7 +78,7 @@ If you still see that some sporadic 503 errors here and there, when working over
 
 # Remove `additional_hosts` option
 
-If you want to remove the option `additional_hosts` from your app (add-on) configuration, you have to add an empty array, not simply remove it. So looking in YAML this would look like this:
+If you want to remove the option `additional_hosts` from your app configuration, you have to add an empty array, not simply remove it. So looking in YAML this would look like this:
 
 `additional_hosts: []`
 
@@ -86,7 +86,7 @@ If you want to remove the option `additional_hosts` from your app (add-on) confi
 
 # Login from Companion App fails due to old refresh tokens
 
-After activating _Cloudflare addon_, the authentication can fail, if the _Companion App_ sends old refresh tokens to the new HomeAssistant URL.
+After activating _Cloudflare app_, the authentication can fail, if the _Companion App_ sends old refresh tokens to the new HomeAssistant URL.
 To mitigate the issue you can remove old _Refresh Tokens_ by navigating to user _Profile_ page on `https://<homeassistant>/profile`.
 Click on the trash bin icon to remove the old refresh token and re-login to HomeAssistant.
 
