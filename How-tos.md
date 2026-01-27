@@ -36,7 +36,7 @@ are able to access Home Assistant, see the
 **Note**: _Please be aware that mobile Home Assistant (companion) apps are not able to work with this setup._
 
 
-## Local vs. remote managed tunnels
+# Local vs. remote managed tunnels
 
 Check the following information if you are unsure which tunnel type to use
 with this app (add-on).
@@ -55,7 +55,7 @@ remote managed tunnel. Have a look at this [how-to](#how-to-configure-remote-tun
 Keep in mind, when using remote tunnels, you will need to configure all hosts
 (including Home Assistant) by yourself.
 
-## How to configure remote tunnels
+# How-To: Configure Remote Tunnel
 
 Follow the next steps to create a Cloudflare Tunnel with the
 Cloudflare Zero Trust Dashboard and connect the Cloudflared Home Assistant app (add-on)
