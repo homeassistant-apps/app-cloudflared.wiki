@@ -62,19 +62,19 @@ to use this tunnel.
 
 1. Open the [Cloudflare Zero Trust Dashboard][cloudflare-zero-trust-dashboard]
    and login.
-1. Search for the `Tunnels` section in the `Networks` menu and create a new tunnel.
+1. Search for the `Connectors` section in the `Networks` menu and create a new tunnel.
    ![Step 1][step-1]
-1. Name the tunnel (choose whatever you like) and hit save.
+1. Select `Cloudflared` as tunnel type and name the tunnel (choose whatever you like) and hit save.
    ![Step 2][step-2]
 1. The tunnel will be created and a code snippet will be displayed. Extract the
-   token out of the code and copy it somewhere safe. (Depending on your OS the
-   picture will vary)
+   token out of the code and copy it somewhere safe, hit next. (Depending on your OS the
+   picture will vary, also make sure to copy the whole token, not only the displayed stub)
    ![Step 3][step-3]
-1. Add your first `Public Hostname` to proxy through the tunnel.
+1. Add your first `Published Application` to proxy through the tunnel.
 1. The pictures below shows how to configure Home Assistant with default HA config.
    (HTTP = SSL disabled, default port 8123)
 1. The corresponding DNS entry will be automatically added to your Cloudflare DNS
-   Zone. If the entry is already exists, you will
+   Zone. If the entry already exists, you will
    see a corresponding error message.
    ![Step 4][step-4]
 1. The dashboard will show your newly created tunnel.
