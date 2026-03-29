@@ -66,7 +66,8 @@ to use this tunnel.
 1. Navigate to `Connectors` in the `Networks` section menu and click `Create a tunnel`.
    ![Cloudflare Connectors][screenshot_Cloudflare-Dash-Connectors]
 1. Select `Cloudflared` as tunnel type and name the tunnel (choose whatever you like) and hit save.
-   ![Step 2][step-2]
+   ![Cloudflare Create a tunnel][screenshot_Cloudflare-Dash-Create_a_tunnel-1]
+   ![Cloudflare Create a tunnel 2][screenshot_Cloudflare-Dash-Create_a_tunnel-2]
 1. The tunnel will be created and a code snippet will be displayed. Extract the
    token out of the code and copy it somewhere safe, hit next. (Depending on your OS the
    picture will vary, also make sure to copy the whole token, not only the displayed stub)
