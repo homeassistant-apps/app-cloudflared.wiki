@@ -62,7 +62,6 @@ Cloudflare Zero Trust Dashboard and connect the Cloudflared Home Assistant app (
 to use this tunnel.
 
 1. Open the [Cloudflare Dashboard][cloudflare-dashboard] and login. Navigare to `Protect & Connect - Zero Trust`
-   ![Cloudflare Dashboard][screenshot_Cloudflare-Dash-Menu]
 1. Navigate to `Connectors` in the `Networks` section menu and click `Create a tunnel`.
    ![Cloudflare Connectors][screenshot_Cloudflare-Dash-Connectors]
 1. Select `Cloudflared` as tunnel type and name the tunnel (choose whatever you like) and hit save.
@@ -115,7 +114,6 @@ to use this tunnel.
 [screenshot_Cloudflare-Dash-Connectors]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Connectors.png
 [screenshot_Cloudflare-Dash-Create_a_tunnel-1]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Create_a_tunnel-1.png
 [screenshot_Cloudflare-Dash-Create_a_tunnel-2]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Create_a_tunnel-2.png
-[screenshot_Cloudflare-Dash-Menu]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Menu.png
 [screenshot_Cloudflare-Dash-Route-traffic]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Route-traffic.png
 [screenshot_HA-App-Logs]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/8.png
 [screenshot_HA-App-Token-Configuration]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/7.png
