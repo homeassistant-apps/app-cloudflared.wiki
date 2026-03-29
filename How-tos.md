@@ -114,6 +114,6 @@ to use this tunnel.
 [screenshot_Cloudflare-Dash-Create_a_tunnel-2]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Create_a_tunnel-2.png
 [screenshot_Cloudflare-Dash-Route-traffic]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Route-traffic.png
 [screentho_Cloudflare_Documentation]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare_Documentation.png
-[screenshot_HA-App-Token-Configuration]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/7.png
+[screenshot_HA-App-Token-Configuration]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/HA-App-Token-Configuration.png
 [self-hosted-applications]: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/self-hosted-apps/
 [waf-rule]: https://developers.cloudflare.com/waf/
