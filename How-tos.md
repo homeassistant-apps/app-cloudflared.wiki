@@ -12,7 +12,7 @@ Depending on the provider and top level domain, costs may vary, so it is worth c
 
 For general and latest information on Cloudflared, please revise the [official Cloudflare documentation][cloudflare-docs].
 
-![Cloudflare Docs Picture][cloudflare-docs-picture]
+![Cloudflare Documentation][screentho_Cloudflare_Documentation]
 
 ## Creation of Account
 
