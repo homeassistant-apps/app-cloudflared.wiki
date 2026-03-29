@@ -75,9 +75,8 @@ to use this tunnel.
 1. Add the conneciton details to Home Assistant, please find below the values for the default config:
    * Subdomain: Whatever subdomain you deserve (e.g. homeassistant)
    * Domain: Your Top-Level-Domain (e.g. example.com)
-   * Type: http
-   * URL: homeassistant:8123
-   (HTTP = SSL disabled for internal communication, default port 8123)
+   * Type: http (no SSL for internal communication only)
+   * URL: homeassistant:8123 (default port 81234)
    ![Cloudflare Route Traffic][screenshot_Cloudflare-Dash-Route-traffic]
 1. The corresponding DNS entry will be automatically added to your Cloudflare DNS
    Zone. If the entry already exists, you will see a corresponding error message.
