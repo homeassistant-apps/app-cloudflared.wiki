@@ -61,10 +61,10 @@ Follow the next steps to create a Cloudflare Tunnel with the
 Cloudflare Zero Trust Dashboard and connect the Cloudflared Home Assistant app (add-on)
 to use this tunnel.
 
-1. Open the [Cloudflare Zero Trust Dashboard][cloudflare-zero-trust-dashboard]
-   and login.
-1. Search for the `Connectors` section in the `Networks` menu and create a new tunnel.
-   ![Step 1][step-1]
+1. Open the [Cloudflare Dashboard][cloudflare-dashboard] and login. Navigare to `Protect & Connect - Zero Trust`
+   ![Cloudflare Dashboard][screenshot_Cloudflare-Dash-Menu]
+1. Navigate to `Connectors` in the `Networks` section menu and click `Create a tunnel`.
+   ![Cloudflare Connectors][screenshot_Cloudflare-Dash-Connectors]
 1. Select `Cloudflared` as tunnel type and name the tunnel (choose whatever you like) and hit save.
    ![Step 2][step-2]
 1. The tunnel will be created and a code snippet will be displayed. Extract the
@@ -105,11 +105,17 @@ to use this tunnel.
 [cloudflare-docs]: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
 [cloudflare-docs-picture]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/10.png
 [cloudflare-registrar]: https://www.cloudflare.com/en-us/products/registrar/
-[cloudflare-zero-trust-dashboard]: https://one.dash.cloudflare.com/
+[cloudflare-dashboard]: https://dash.cloudflare.com/
 [cloudflaretutorial]: https://support.cloudflare.com/hc/en-us/articles/360027989951-Getting-Started-with-Cloudflare
 [configuration.yaml]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
 [godaddy]: https://www.godaddy.com/
 [namecheap]: https://www.namecheap.com/
+[screenshot_Cloudflare-Dash-Configure]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Configure.png
+[screenshot_Cloudflare-Dash-Connectors]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Connectors.png
+[screenshot_Cloudflare-Dash-Create_a_tunnel-1]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Create_a_tunnel-1.png
+[screenshot_Cloudflare-Dash-Create_a_tunnel-2]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Create_a_tunnel-2.png
+[screenshot_Cloudflare-Dash-Menu]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Menu.png
+[screenshot_Cloudflare-Dash-Route-traffic]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Route-traffic.png
 [self-hosted-applications]: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/self-hosted-apps/
 [step-1]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/1.png
 [step-2]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/2.png
