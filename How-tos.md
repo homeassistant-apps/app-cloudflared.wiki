@@ -73,11 +73,15 @@ to use this tunnel.
    picture will vary, also make sure to copy the whole token, not only the displayed stub)
    ![Cloudflare Configure][screenshot_Cloudflare-Dash-Configure]
 1. Add your first `Published Application` to proxy through the tunnel.
-1. The pictures below shows how to configure Home Assistant with default HA config.
-   (HTTP = SSL disabled, default port 8123)
+1. Add the conneciton details to Home Assistant, please find below the values for the default config:
+   * Subdomain: Whatever subdomain you deserve (e.g. homeassistant)
+   * Domain: Your Top-Level-Domain (e.g. example.com)
+   * Type: http
+   * URL: http://homeassistant:8123
+   (HTTP = SSL disabled for internal communication, default port 8123)
+   ![Cloudflare Route Traffic][screenshot_Cloudflare-Dash-Route-traffic]
 1. The corresponding DNS entry will be automatically added to your Cloudflare DNS
    Zone. If the entry already exists, you will see a corresponding error message.
-   ![Cloudflare Route Traffic][screenshot_Cloudflare-Dash-Route-traffic]
 1. The dashboard will show your newly created tunnel.
 1. You can `Configure` more hosts (e.g. your NAS, Code Studio app (add-on), ...)
    or continue with the next step.
@@ -116,10 +120,4 @@ to use this tunnel.
 [screenshot_HA-App-Logs]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/8.png
 [screenshot_HA-App-Token-Configuration]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/7.png
 [self-hosted-applications]: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/self-hosted-apps/
-[step-1]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/1.png
-[step-2]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/2.png
-[step-3]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/3.png
-[step-4]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/4.png
-[step-5]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/5.png
-[step-6]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/6.png
 [waf-rule]: https://developers.cloudflare.com/waf/
