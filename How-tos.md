@@ -91,7 +91,6 @@ to use this tunnel.
    ![HA App Token Configuration][screenshot_HA-App-Token-Configuration]
 1. Start the app (add-on) and check the logs.
 1. If everything went well, you should be connected to your tunnel.
-   ![HA App Logs][screenshot_HA-App-Logs]
 1. Check the Cloudflare Zero Trust Dashboard again to see that your tunnel is
    connected.
 1. You may add additional hosts from there. (Changes will be replicated to your
@@ -115,7 +114,6 @@ to use this tunnel.
 [screenshot_Cloudflare-Dash-Create_a_tunnel-1]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Create_a_tunnel-1.png
 [screenshot_Cloudflare-Dash-Create_a_tunnel-2]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Create_a_tunnel-2.png
 [screenshot_Cloudflare-Dash-Route-traffic]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Route-traffic.png
-[screenshot_HA-App-Logs]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/8.png
 [screenshot_HA-App-Token-Configuration]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/7.png
 [self-hosted-applications]: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/self-hosted-apps/
 [waf-rule]: https://developers.cloudflare.com/waf/
