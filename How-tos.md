@@ -71,32 +71,28 @@ to use this tunnel.
 1. The tunnel will be created and a code snippet will be displayed. Extract the
    token out of the code and copy it somewhere safe, hit next. (Depending on your OS the
    picture will vary, also make sure to copy the whole token, not only the displayed stub)
-   ![Step 3][step-3]
+   ![Cloudflare Configure][screenshot_Cloudflare-Dash-Configure]
 1. Add your first `Published Application` to proxy through the tunnel.
 1. The pictures below shows how to configure Home Assistant with default HA config.
    (HTTP = SSL disabled, default port 8123)
 1. The corresponding DNS entry will be automatically added to your Cloudflare DNS
-   Zone. If the entry already exists, you will
-   see a corresponding error message.
-   ![Step 4][step-4]
+   Zone. If the entry already exists, you will see a corresponding error message.
+   ![Cloudflare Route Traffic][screenshot_Cloudflare-Dash-Route-traffic]
 1. The dashboard will show your newly created tunnel.
 1. You can `Configure` more hosts (e.g. your NAS, Code Studio app (add-on), ...)
    or continue with the next step.
-   ![Step 5][step-5]
 1. Open your Home Assistant instance and open the Cloudflared app (add-on) configuration
    page. Search for the `tunnel_token` field, named Cloudflare Tunnel Token.
-   ![Step 6][step-6]
 1. Copy in your token from step 4 of this guide.
 1. **All other configuration options will be ignored.**
-   ![Step 7][step-7]
+   ![HA App Token Configuration][screenshot_HA-App-Token-Configuration]
 1. Start the app (add-on) and check the logs.
 1. If everything went well, you should be connected to your tunnel.
-   ![Step 8][step-8]
+   ![HA App Logs][screenshot_HA-App-Logs]
 1. Check the Cloudflare Zero Trust Dashboard again to see that your tunnel is
    connected.
 1. You may add additional hosts from there. (Changes will be replicated to your
    tunnel without the need to restart the tunnel/app (add-on))
-   ![Step 9][step-9]
 1. Make sure to adapt your Home Assistant [configuration.yaml][configuration.yaml]
    to allow proxying traffic from this app (add-on).
 
@@ -117,6 +113,8 @@ to use this tunnel.
 [screenshot_Cloudflare-Dash-Create_a_tunnel-2]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Create_a_tunnel-2.png
 [screenshot_Cloudflare-Dash-Menu]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Menu.png
 [screenshot_Cloudflare-Dash-Route-traffic]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/Cloudflare-Dash-Route-traffic.png
+[screenshot_HA-App-Logs]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/8.png
+[screenshot_HA-App-Token-Configuration]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/7.png
 [self-hosted-applications]: https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/self-hosted-apps/
 [step-1]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/1.png
 [step-2]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/2.png
@@ -124,7 +122,4 @@ to use this tunnel.
 [step-4]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/4.png
 [step-5]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/5.png
 [step-6]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/6.png
-[step-7]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/7.png
-[step-8]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/8.png
-[step-9]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/docs/images/9.png
 [waf-rule]: https://developers.cloudflare.com/waf/
