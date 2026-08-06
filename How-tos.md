@@ -76,7 +76,7 @@ to use this tunnel.
    * Subdomain: Whatever subdomain you deserve (e.g. homeassistant)
    * Domain: Your Top-Level-Domain (e.g. example.com)
    * Type: http (no SSL for internal communication only)
-   * URL: homeassistant:8123 (default port 81234)
+   * URL: homeassistant (No port needed when using default http or https, otherwise use homeassistant:_PORT_)
    ![Cloudflare Route Traffic][screenshot_Cloudflare-Dash-Route-traffic]
 1. The corresponding DNS entry will be automatically added to your Cloudflare DNS
    Zone. If the entry already exists, you will see a corresponding error message.
