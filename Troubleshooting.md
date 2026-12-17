@@ -2,9 +2,36 @@ In this page you can find the most common problems users reported and respecting
 
 # 400: Bad Request error
 
-Make sure to add the [trusted proxy setting][trusted-proxy-setting] correctly.
-Make sure to copy and paste the code snippet without adapting anything.
-There is no need to adapt IP ranges as the app is working as proxy.
+Home Assistant answers with _400: Bad Request_ if it does not trust the app as a reverse proxy.
+Its log then shows one of these errors:
+
+- `A request from a reverse proxy was received from 172.30.33.x, but your HTTP integration is not set-up for reverse proxies`: _Trust X-Forwarded-For_ is turned off.
+- `Received X-Forwarded-For header from an untrusted proxy 172.30.33.x` (or `fd0c:ac1e:2100::x`): this address is missing from the trusted proxies.
+
+To fix this, add the [trusted proxy setting][trusted-proxy-setting].
+Since Home Assistant 2026.8, go to _Settings_ > _System_ > _Network_ and find the _HTTP server_ section. Under _Reverse proxy_:
+
+1. Turn on _Trust X-Forwarded-For_.
+2. Add `172.30.33.0/24` and `fd0c:ac1e:2100::/48` to _Trusted proxies_ as two separate entries.
+3. Select _Save_, then _Save and restart_.
+
+On older Home Assistant versions, add this to your `configuration.yaml` and restart Home Assistant:
+
+```yaml
+http:
+  use_x_forwarded_for: true
+  trusted_proxies:
+    - 172.30.33.0/24
+    - fd0c:ac1e:2100::/48
+```
+
+There is no need to adapt these networks.
+They belong to the internal network of the Home Assistant Supervisor and are the same on every installation.
+Since Supervisor 2026.04, this network uses IPv6 as well as IPv4.
+Requests come from the app's IPv6 address if a service is reached over IPv6, for example a hostname in a remotely managed tunnel that only resolves to an IPv6 address.
+That is why the IPv6 entry is needed.
+
+If the address in the error is in neither network, for example with non-standard setups like Proxmox, add that address as well.
 
 # 404: Not found
 
@@ -82,7 +109,7 @@ If you want to remove the option `additional_hosts` from your app configuration,
 
 `additional_hosts: []`
 
-[trusted-proxy-setting]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/cloudflared/DOCS.md#configurationyaml
+[trusted-proxy-setting]: https://github.com/homeassistant-apps/app-cloudflared/blob/main/cloudflared/DOCS.md#http-server
 
 # Login from Companion App fails due to old refresh tokens
 
