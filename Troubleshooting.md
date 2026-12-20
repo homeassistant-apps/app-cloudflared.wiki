@@ -126,3 +126,47 @@ If you are having problems connecting to HA from different devices / browsers / 
 If you get this issue when connecting via https via Cloudflare, a potential solution is to force a redirect from HTTP to HTTPS. Go to your Cloudfare dashboard, then click on your domain, SSL/TLS -> Edge Certificates. In the new window, scroll down and check "always use HTTPS".
 
 Another issue leading to this error might be that your SSL certificate is not issued yet. On that same screen (Edge Certificates) at the top you can see the Status of the certificate. If the status is `Pending` and not `Active`, you have to wait for up to 24h for it to be activated.
+
+# Tunnel connection errors
+
+Cloudflared connects to Cloudflare over QUIC by default, which uses outbound UDP port 7844.
+If UDP is blocked or unreliable, try HTTP/2 over TCP port 7844 instead by adding this to `run_parameters`:
+
+```yaml
+run_parameters:
+  - "--protocol=http2"
+```
+
+If connection errors appear limited to IPv6 edge connectivity, try forcing IPv4 with this `run_parameters` entry:
+
+```yaml
+run_parameters:
+  - "--edge-ip-version=4"
+```
+
+If the logs show DNS lookup failures, check that the host's DNS resolver can resolve Cloudflare hostnames such as `region1.v2.argotunnel.com` and `api.cloudflare.com`.
+The app waits for DNS during startup, but cannot connect until DNS is working.
+
+# Error 1033
+
+Cloudflare Error 1033 means Cloudflare cannot reach a connected tunnel connector.
+Check that the app is running, review its logs for connection or DNS errors, and confirm the connector is healthy in the Cloudflare dashboard.
+
+# Home Assistant loads incorrectly or shows missing resources
+
+If the Home Assistant page loads but tiles, cards, or frontend files are missing, first compare local access with access through the tunnel.
+If the problem only occurs through Cloudflare and the browser console shows stale or missing resources, purge the Cloudflare cache for the hostname.
+Check that no Cache Rule or Page Rule is caching Home Assistant responses; if needed, add a rule to bypass cache for the Home Assistant hostname.
+
+# Safari or the Companion App fails while desktop browsers work
+
+Test with HTTP/3 disabled in the Cloudflare dashboard. The location of this setting can vary with dashboard updates.
+
+If Cloudflare Access is enabled, review the Access policy and identity-provider compatibility with the mobile app.
+Do not leave the hostname unprotected as a workaround; use an Access policy that supports the intended client.
+
+# Large transfers fail through the tunnel
+
+Cloudflare applies plan- and product-specific limits to proxied request and response sizes.
+If a backup or other large transfer fails consistently at a particular size, compare it with the current Cloudflare limits and test the same transfer locally.
+The app cannot increase Cloudflare's limits.
